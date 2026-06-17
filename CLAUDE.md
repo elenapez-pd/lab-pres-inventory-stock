@@ -86,8 +86,8 @@ When the presentation is ready:
 4. **Create a public repo in the FLATPAY-DK org** and push. The hub directory lists every
    `lab-pres-*` repo with complete frontmatter within ~5 minutes.
 
-The starter's own README frontmatter is intentionally blank so it stays out of the
-directory — only fill it in on the renamed copy.
+Replace the starter's own frontmatter values on the renamed copy — don't ship a
+presentation whose README still reads "Presentation Starter".
 
 ## Optional: password-protect a presentation
 

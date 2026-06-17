@@ -1,8 +1,8 @@
 ---
-name:
-creator:
-preview:
-created:
+name: Presentation Starter
+creator: derekfidler
+preview: https://starter.presentations.flatpay.dev
+created: 2026-06-17
 ---
 
 # Flatpay Presentation Starter
@@ -71,8 +71,8 @@ created: 2026-06-17
 ---
 ```
 
-> The starter's own frontmatter is intentionally left blank so it does **not**
-> appear in the directory. Fill it in only on your renamed copy.
+> Replace the starter's frontmatter values (and everything below) with your own —
+> don't ship a presentation that still says "Presentation Starter".
 
 ## Private packages
 

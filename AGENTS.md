@@ -36,5 +36,5 @@ fabricate numbers.
 1. Rename to `lab-pres-<slug>`. 2. Deploy to `<slug>.presentations.flatpay.dev` (Vercel;
 project needs a `GITHUB_TOKEN` build env var). 3. Fill README frontmatter (`name`,
 `creator`, `preview`, `created`). 4. Push a public repo to the **FLATPAY-DK** org — the
-`presentations.flatpay.dev` directory lists it automatically. Leave the starter's own
-frontmatter blank so it stays out of the directory.
+`presentations.flatpay.dev` directory lists it automatically. Replace the starter's own
+frontmatter values on the renamed copy.
