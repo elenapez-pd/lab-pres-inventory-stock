@@ -1,4 +1,5 @@
 import { StarterNavBar } from "@/components/starter-nav-bar";
+import { designSystemStats } from "@/lib/design-system-stats";
 
 const SHAPES: { title: string; blurb: string; prompt: string }[] = [
   {
@@ -97,6 +98,18 @@ export default function Home() {
             </a>
           </p>
         </section>
+
+        <footer className="mt-16 flex flex-col gap-1 border-t pt-6">
+          <p className="eyebrow text-muted-foreground">Installed</p>
+          <p className="font-mono text-xs leading-relaxed text-foreground">
+            @flatpay-dk/portal-ui v{designSystemStats.portalUiVersion} ·{" "}
+            @flatpay-dk/lab-kit v{designSystemStats.labKitVersion} ·{" "}
+            @flatpay-dk/tailwind-preset v{designSystemStats.tailwindPresetVersion}
+          </p>
+          <p className="font-mono text-xs leading-relaxed text-muted-foreground">
+            {designSystemStats.componentCount} components · {designSystemStats.tokenCount} tokens
+          </p>
+        </footer>
       </main>
     </>
   );
