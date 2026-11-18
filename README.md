@@ -79,7 +79,8 @@ created: 2026-06-17
 `@flatpay-dk/*` packages come from GitHub Packages. `pnpm install` reads a token
 from `GITHUB_TOKEN` (CI/Vercel) or your `~/.npmrc` (local dev). You need a GitHub
 Personal Access Token with `read:packages`, authorised for the FLATPAY-DK org —
-the getting-started guide walks through this.
+the getting-started guide walks through this. Prefer plain language? Type `/product-assistant:setup-github`
+in Claude Code (from the `product-assistant` plugin) and choose "publish presentations".
 
 ## Project structure
 
