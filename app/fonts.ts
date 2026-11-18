@@ -1,10 +1,10 @@
 import localFont from "next/font/local";
-import { interTight, martianMono } from "@flatpay-dk/portal-ui/fonts";
+import { interTight, martianMono } from "@flatpay-miscellaneous/lab-kit/fonts";
 
 // Founders Grotesk X-Condensed is a Klim commercial face and is NOT shipped in
-// @flatpay-dk/portal-ui. Flatpay holds the licence and keeps the binaries in
+// @flatpay-miscellaneous/lab-kit. Flatpay holds the licence and keeps the binaries in
 // /app/fonts, wired as --font-display. Inter Tight (--font-sans) and Martian Mono
-// (--font-mono) come from @flatpay-dk/portal-ui/fonts.
+// (--font-mono) come from @flatpay-miscellaneous/lab-kit/fonts.
 export const founders = localFont({
   src: [
     { path: "./fonts/FoundersGroteskX-Condensed-Semibold.otf", weight: "600", style: "normal" },

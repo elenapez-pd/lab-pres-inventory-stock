@@ -1,13 +1,5 @@
 @import "tailwindcss";
-@import "@flatpay-dk/tailwind-preset/preset.css";
+@import "@flatpay-miscellaneous/lab-kit/tailwind.css";
 
-/* Tailwind v4 scans these for class names used by the design-system dist. */
-@source "../node_modules/@flatpay-dk/portal-ui/dist/**/*.{js,mjs,cjs}";
-@source "../node_modules/@flatpay-dk/lab-kit/dist/**/*.{js,mjs,cjs}";
-
-:root {
-  color-scheme: light;
-}
-[data-theme="dark"] {
-  color-scheme: dark;
-}
+/* Tailwind v4 scans the design-system dist for the class names it uses. */
+@source "../node_modules/@flatpay-miscellaneous/lab-kit/dist/**/*.js";

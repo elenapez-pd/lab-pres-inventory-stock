@@ -10,7 +10,7 @@ created: 2026-06-17
 A ready-to-run template for building **Flatpay presentation microsites** — slide
 decks, data-report long-reads, and interactive dashboards — on the Flatpay Lab
 design system. Built with Next.js 16 (App Router), React 19, TypeScript, Tailwind
-v4, and `@flatpay-dk/portal-ui` + `@flatpay-dk/lab-kit`.
+v4, and `@flatpay-miscellaneous/lab-kit`.
 
 > New here? The full, no-experience-needed walkthrough lives at
 > **[presentations.flatpay.dev/getting-started](https://presentations.flatpay.dev/getting-started)**.
@@ -52,13 +52,13 @@ All Flatpay presentations live under `presentations.flatpay.dev`. Ask Claude:
 > `<slug>.presentations.flatpay.dev`.
 
 (One-time Vercel setup is covered in the getting-started guide. The Vercel project
-needs a `GITHUB_TOKEN` build env var so it can install the private `@flatpay-dk`
+needs a `GITHUB_TOKEN` build env var so it can install the private `@flatpay-miscellaneous`
 packages.)
 
 ## Publish to the directory
 
 When it's ready, ask Claude to rename the project to `lab-pres-<slug>`, fill in the
-README frontmatter, and push a repo to the **FLATPAY-DK** org. The hub at
+README frontmatter, and push a repo to the **Flatpay-Miscellaneous** org. The hub at
 `presentations.flatpay.dev` lists every `lab-pres-*` repo whose README frontmatter
 has `name`, `creator`, and `preview` — so a finished README looks like:
 
@@ -76,9 +76,9 @@ created: 2026-06-17
 
 ## Private packages
 
-`@flatpay-dk/*` packages come from GitHub Packages. `pnpm install` reads a token
+`@flatpay-miscellaneous/*` packages come from GitHub Packages. `pnpm install` reads a token
 from `GITHUB_TOKEN` (CI/Vercel) or your `~/.npmrc` (local dev). You need a GitHub
-Personal Access Token with `read:packages`, authorised for the FLATPAY-DK org —
+Personal Access Token with `read:packages`, authorised for the Flatpay-Miscellaneous org —
 the getting-started guide walks through this. Prefer plain language? Type `/product-assistant:setup-github`
 in Claude Code (from the `product-assistant` plugin) and choose "publish presentations".
 
@@ -88,7 +88,7 @@ in Claude Code (from the `product-assistant` plugin) and choose "publish present
 app/
   layout.tsx          Root layout — fonts + pre-paint theme boot
   page.tsx            The starter launchpad page (replace with your presentation)
-  globals.css         Tailwind v4 + @flatpay-dk/tailwind-preset
+  globals.css         Tailwind v4 + @flatpay-miscellaneous/lab-kit/tailwind.css
   fonts.ts            Founders Grotesk (display) + Inter Tight / Martian Mono
   fonts/              Licensed Founders Grotesk binaries
 components/

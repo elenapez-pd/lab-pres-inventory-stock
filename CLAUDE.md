@@ -5,10 +5,10 @@ and opens it in Claude Code, you help them turn a brief into a polished, on-bran
 presentation and ship it to `presentations.flatpay.dev`.
 
 Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind v4,
-`@flatpay-dk/portal-ui`, `@flatpay-dk/lab-kit`, `@flatpay-dk/tailwind-preset`.
+`@flatpay-miscellaneous/lab-kit`.
 
 Dev server: `pnpm dev` → `http://localhost:3002`. Build check: `pnpm build` (runs
-typecheck). Package manager is **pnpm**. Private `@flatpay-dk/*` packages install
+typecheck). Package manager is **pnpm**. Private `@flatpay-miscellaneous/*` packages install
 via `GITHUB_TOKEN` (see README → Private packages).
 
 ## What you're building
@@ -45,7 +45,7 @@ same honesty.
 
 ### Aesthetic direction — the system is binding
 
-Built on `@flatpay-dk/portal-ui` + `@flatpay-dk/lab-kit`. All token choices are binding:
+Built on `@flatpay-miscellaneous/lab-kit`. All token choices are binding:
 
 - **Type:** display / H1 in *Founders Grotesk* (`font-display`), authored sentence-case
   and uppercased at render (`uppercase`). Everything else in Inter Tight (the default
@@ -80,10 +80,10 @@ When the presentation is ready:
 
 1. **Rename** the project folder to `lab-pres-<slug>` (e.g. `lab-pres-checkout-categories`).
 2. **Deploy** to `<slug>.presentations.flatpay.dev` via the Vercel CLI / MCP. The Vercel
-   project needs a `GITHUB_TOKEN` build env var to install the private `@flatpay-dk` packages.
+   project needs a `GITHUB_TOKEN` build env var to install the private `@flatpay-miscellaneous` packages.
 3. **Fill in the README frontmatter** — `name`, `creator` (GitHub username), `preview`
    (the deployed URL), `created` (the GitHub repo creation date, not the first commit).
-4. **Create a public repo in the FLATPAY-DK org** and push. The hub directory lists every
+4. **Create a public repo in the Flatpay-Miscellaneous org** and push. The hub directory lists every
    `lab-pres-*` repo with complete frontmatter within ~5 minutes.
 
 Replace the starter's own frontmatter values on the renamed copy — don't ship a

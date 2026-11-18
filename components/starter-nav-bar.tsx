@@ -1,6 +1,5 @@
-import { LabNavBar } from "@flatpay-dk/lab-kit";
-import { ThemeToggle } from "./theme-toggle";
+import { LabNavBar, LabNavBarThemeToggle } from "@flatpay-miscellaneous/lab-kit";
 
 export function StarterNavBar() {
-  return <LabNavBar badge="Starter" themeToggle={<ThemeToggle />} />;
+  return <LabNavBar badge="Starter" themeToggle={<LabNavBarThemeToggle />} />;
 }

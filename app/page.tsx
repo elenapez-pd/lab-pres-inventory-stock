@@ -1,5 +1,5 @@
 import { StarterNavBar } from "@/components/starter-nav-bar";
-import { designSystemStats } from "@/lib/design-system-stats";
+import { LAB_KIT_REGISTRY } from "@flatpay-miscellaneous/lab-kit/registry";
 
 const SHAPES: { title: string; blurb: string; prompt: string }[] = [
   {
@@ -40,11 +40,7 @@ export default function Home() {
             wired in — Founders Grotesk for display, Inter Tight for everything else,
             light and dark themes, all on tokens from{" "}
             <code className="rounded bg-muted px-1 font-mono text-sm">
-              @flatpay-dk/portal-ui
-            </code>{" "}
-            and{" "}
-            <code className="rounded bg-muted px-1 font-mono text-sm">
-              @flatpay-dk/lab-kit
+              @flatpay-miscellaneous/lab-kit
             </code>
             . Toggle the theme in the nav to see it. Then describe what you want to
             Claude — it&apos;ll build on top of this.
@@ -75,7 +71,7 @@ export default function Home() {
             {[
               ["Brief Claude in plan mode", "Press Shift+Tab, then describe what you're building — paste data URLs, screenshots, Figma links, or a reference project folder."],
               ["Deploy a preview", "Ask Claude to deploy to <slug>.presentations.flatpay.dev. You get a shareable URL in seconds."],
-              ["Publish to FLATPAY-DK", "Ask Claude to rename the project to lab-pres-<slug>, fill in the README frontmatter, and push. It appears in the Presentations directory within minutes."],
+              ["Publish to Flatpay-Miscellaneous", "Ask Claude to rename the project to lab-pres-<slug>, fill in the README frontmatter, and push. It appears in the Presentations directory within minutes."],
             ].map(([title, body], i) => (
               <li key={title} className="flex gap-4 rounded-lg border bg-card p-5">
                 <span className="font-display text-2xl font-bold leading-none text-muted-foreground">
@@ -102,12 +98,10 @@ export default function Home() {
         <footer className="mt-16 flex flex-col gap-1 border-t pt-6">
           <p className="eyebrow text-muted-foreground">Installed</p>
           <p className="font-mono text-xs leading-relaxed text-foreground">
-            @flatpay-dk/portal-ui v{designSystemStats.portalUiVersion} ·{" "}
-            @flatpay-dk/lab-kit v{designSystemStats.labKitVersion} ·{" "}
-            @flatpay-dk/tailwind-preset v{designSystemStats.tailwindPresetVersion}
+            @flatpay-miscellaneous/lab-kit v{LAB_KIT_REGISTRY.version}
           </p>
           <p className="font-mono text-xs leading-relaxed text-muted-foreground">
-            {designSystemStats.componentCount} components · {designSystemStats.tokenCount} tokens
+            {LAB_KIT_REGISTRY.counts.components} components · {LAB_KIT_REGISTRY.counts.tokens} tokens
           </p>
         </footer>
       </main>
