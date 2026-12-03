@@ -4,8 +4,8 @@ import { ThemeScript } from "@flatpay-miscellaneous/lab-kit";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Flatpay Presentation Starter",
-  description: "A ready-to-run template for building Flatpay presentation microsites.",
+  title: "Inventory: Stock",
+  description: "Research, prototype, decisions and open questions for Flatpay Inventory (Stock), to scope v2.",
   robots: "noindex, nofollow",
 };
 
